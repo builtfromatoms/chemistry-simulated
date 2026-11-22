@@ -1,0 +1,177 @@
+{
+ "method": "B3LYP/def2-TZVP (PySCF); O-H length relaxed at each angle",
+ "water_scan": [
+  {
+   "angle": 80,
+   "E_hartree": -76.4463123,
+   "r_oh": 0.9814,
+   "dE_kcal": 10.47,
+   "dE_eV": 0.454
+  },
+  {
+   "angle": 85,
+   "E_hartree": -76.4524852,
+   "r_oh": 0.9766,
+   "dE_kcal": 6.6,
+   "dE_eV": 0.286
+  },
+  {
+   "angle": 90,
+   "E_hartree": -76.4571633,
+   "r_oh": 0.9725,
+   "dE_kcal": 3.66,
+   "dE_eV": 0.159
+  },
+  {
+   "angle": 95,
+   "E_hartree": -76.4604213,
+   "r_oh": 0.969,
+   "dE_kcal": 1.62,
+   "dE_eV": 0.07
+  },
+  {
+   "angle": 100,
+   "E_hartree": -76.4623373,
+   "r_oh": 0.9657,
+   "dE_kcal": 0.41,
+   "dE_eV": 0.018
+  },
+  {
+   "angle": 105,
+   "E_hartree": -76.4629942,
+   "r_oh": 0.9628,
+   "dE_kcal": 0.0,
+   "dE_eV": 0.0
+  },
+  {
+   "angle": 105.25,
+   "E_hartree": -76.4629956,
+   "r_oh": 0.9627,
+   "dE_kcal": 0.0,
+   "dE_eV": 0.0
+  },
+  {
+   "angle": 110,
+   "E_hartree": -76.4624833,
+   "r_oh": 0.9602,
+   "dE_kcal": 0.32,
+   "dE_eV": 0.014
+  },
+  {
+   "angle": 115,
+   "E_hartree": -76.4609083,
+   "r_oh": 0.9578,
+   "dE_kcal": 1.31,
+   "dE_eV": 0.057
+  },
+  {
+   "angle": 120,
+   "E_hartree": -76.4583887,
+   "r_oh": 0.9555,
+   "dE_kcal": 2.89,
+   "dE_eV": 0.125
+  },
+  {
+   "angle": 125,
+   "E_hartree": -76.4550607,
+   "r_oh": 0.9532,
+   "dE_kcal": 4.98,
+   "dE_eV": 0.216
+  },
+  {
+   "angle": 130,
+   "E_hartree": -76.4510779,
+   "r_oh": 0.951,
+   "dE_kcal": 7.48,
+   "dE_eV": 0.324
+  },
+  {
+   "angle": 135,
+   "E_hartree": -76.4466106,
+   "r_oh": 0.9491,
+   "dE_kcal": 10.28,
+   "dE_eV": 0.446
+  },
+  {
+   "angle": 140,
+   "E_hartree": -76.4418441,
+   "r_oh": 0.9469,
+   "dE_kcal": 13.27,
+   "dE_eV": 0.576
+  },
+  {
+   "angle": 145,
+   "E_hartree": -76.4369754,
+   "r_oh": 0.9448,
+   "dE_kcal": 16.33,
+   "dE_eV": 0.708
+  },
+  {
+   "angle": 150,
+   "E_hartree": -76.4322087,
+   "r_oh": 0.9429,
+   "dE_kcal": 19.32,
+   "dE_eV": 0.838
+  },
+  {
+   "angle": 155,
+   "E_hartree": -76.4277474,
+   "r_oh": 0.9411,
+   "dE_kcal": 22.12,
+   "dE_eV": 0.959
+  },
+  {
+   "angle": 160,
+   "E_hartree": -76.4237865,
+   "r_oh": 0.9396,
+   "dE_kcal": 24.6,
+   "dE_eV": 1.067
+  },
+  {
+   "angle": 165,
+   "E_hartree": -76.420502,
+   "r_oh": 0.9381,
+   "dE_kcal": 26.67,
+   "dE_eV": 1.156
+  },
+  {
+   "angle": 170,
+   "E_hartree": -76.4180424,
+   "r_oh": 0.9372,
+   "dE_kcal": 28.21,
+   "dE_eV": 1.223
+  },
+  {
+   "angle": 175,
+   "E_hartree": -76.4165199,
+   "r_oh": 0.9366,
+   "dE_kcal": 29.16,
+   "dE_eV": 1.265
+  },
+  {
+   "angle": 180,
+   "E_hartree": -76.4160045,
+   "r_oh": 0.9363,
+   "dE_kcal": 29.49,
+   "dE_eV": 1.279
+  }
+ ],
+ "water_linear_cost": {
+  "kcal_mol": 29.49,
+  "eV": 1.279
+ },
+ "h2s": {
+  "angle_deg": 92.55,
+  "sh_angstrom": 1.3426,
+  "experiment_angle_deg": 92.11
+ },
+ "co2": {
+  "angle_deg": 180.0,
+  "co_angstrom": 1.1597,
+  "started_from_deg": 150.0
+ },
+ "seconds": {
+  "scan": 104.2,
+  "total": 127.0
+ }
+}
