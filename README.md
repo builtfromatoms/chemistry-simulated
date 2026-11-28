@@ -8,6 +8,7 @@ The numbers and shapes in the videos come from the scripts in this repository.
 |---|---|---|
 | 1. Why is water bent? | [Why Water Is Bent: DFT on H2O in PySCF](https://youtu.be/grrWGlfedA4) | [`e01-water-bent`](e01-water-bent) |
 | 2. Why are carrots orange? | [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://youtu.be/wjGWBKl0Sec) | [`e02-carrots-orange`](e02-carrots-orange) |
+| 3. Why does carbon dioxide trap heat? | [Why CO2 Traps Heat: Calculating IR Absorption in PySCF](https://youtu.be/vUXx2JkOhok) | [`e03-co2-heat`](e03-co2-heat) |
 
 ## Running the scripts
 

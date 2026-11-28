@@ -1,0 +1,11 @@
+{
+ "temperature_K": 288.0,
+ "peak_cm-1": 564.8,
+ "peak_um": 17.71,
+ "share": {
+  "co2_uneven_stretch_2250_2400": 0.0017,
+  "co2_bend_600_750": 0.1564,
+  "window_8_to_12_um": 0.2528,
+  "beyond_20_um": 0.2835
+ }
+}
