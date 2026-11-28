@@ -1,0 +1,135 @@
+{
+ "method": "The two classic cheap models for the colour of polyenes, run on the same geometries as the DFT work.",
+ "parameters": {
+  "beta0_eV": -2.39,
+  "r0_A": 1.397,
+  "decay_A": 0.3,
+  "U_eV": 11.13
+ },
+ "chains": {
+  "1": {
+   "pi_atoms": 2,
+   "hueckel_eV": 5.917,
+   "hueckel_nm": 209.5,
+   "hueckel_seconds": 0.0001,
+   "ppp_bright_eV": 8.741,
+   "ppp_bright_nm": 141.8,
+   "ppp_lowest_eV": 8.741,
+   "ppp_seconds": 0.0
+  },
+  "2": {
+   "pi_atoms": 4,
+   "hueckel_eV": 4.098,
+   "hueckel_nm": 302.5,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 6.368,
+   "ppp_bright_nm": 194.7,
+   "ppp_lowest_eV": 6.368,
+   "ppp_seconds": 0.001
+  },
+  "3": {
+   "pi_atoms": 6,
+   "hueckel_eV": 3.191,
+   "hueckel_nm": 388.6,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 5.262,
+   "ppp_bright_nm": 235.6,
+   "ppp_lowest_eV": 5.262,
+   "ppp_seconds": 0.002
+  },
+  "4": {
+   "pi_atoms": 8,
+   "hueckel_eV": 2.651,
+   "hueckel_nm": 467.7,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 4.596,
+   "ppp_bright_nm": 269.7,
+   "ppp_lowest_eV": 4.596,
+   "ppp_seconds": 0.003
+  },
+  "5": {
+   "pi_atoms": 10,
+   "hueckel_eV": 2.295,
+   "hueckel_nm": 540.1,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 4.154,
+   "ppp_bright_nm": 298.5,
+   "ppp_lowest_eV": 4.154,
+   "ppp_seconds": 0.007
+  },
+  "6": {
+   "pi_atoms": 12,
+   "hueckel_eV": 2.043,
+   "hueckel_nm": 606.9,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.838,
+   "ppp_bright_nm": 323.1,
+   "ppp_lowest_eV": 3.838,
+   "ppp_seconds": 0.013
+  },
+  "7": {
+   "pi_atoms": 14,
+   "hueckel_eV": 1.855,
+   "hueckel_nm": 668.2,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.603,
+   "ppp_bright_nm": 344.1,
+   "ppp_lowest_eV": 3.603,
+   "ppp_seconds": 0.024
+  },
+  "8": {
+   "pi_atoms": 16,
+   "hueckel_eV": 1.711,
+   "hueckel_nm": 724.7,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.423,
+   "ppp_bright_nm": 362.2,
+   "ppp_lowest_eV": 3.423,
+   "ppp_seconds": 0.038
+  },
+  "9": {
+   "pi_atoms": 18,
+   "hueckel_eV": 1.597,
+   "hueckel_nm": 776.6,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.281,
+   "ppp_bright_nm": 377.8,
+   "ppp_lowest_eV": 3.281,
+   "ppp_seconds": 0.06
+  },
+  "10": {
+   "pi_atoms": 20,
+   "hueckel_eV": 1.504,
+   "hueckel_nm": 824.2,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.168,
+   "ppp_bright_nm": 391.4,
+   "ppp_lowest_eV": 3.168,
+   "ppp_seconds": 0.085
+  },
+  "11": {
+   "pi_atoms": 22,
+   "hueckel_eV": 1.428,
+   "hueckel_nm": 868.2,
+   "hueckel_seconds": 0.0,
+   "ppp_bright_eV": 3.075,
+   "ppp_bright_nm": 403.2,
+   "ppp_lowest_eV": 3.075,
+   "ppp_seconds": 0.128
+  }
+ },
+ "beta_carotene": {
+  "pi_atoms": 22,
+  "hueckel_eV": 1.492,
+  "hueckel_nm": 831.0,
+  "hueckel_seconds": 0.0,
+  "ppp_bright_eV": 3.149,
+  "ppp_bright_nm": 393.7,
+  "ppp_lowest_eV": 3.149,
+  "ppp_seconds": 0.127
+ },
+ "beta_carotene_untwisted": {
+  "hueckel_nm": 849.8,
+  "ppp_bright_nm": 398.4
+ }
+}

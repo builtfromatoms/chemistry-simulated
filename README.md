@@ -7,6 +7,7 @@ The numbers and shapes in the videos come from the scripts in this repository.
 | Episode | Video | Folder |
 |---|---|---|
 | 1. Why is water bent? | [Calculating Why Water Is Bent](https://www.youtube.com/@BuiltFromAtoms) | [`e01-water-bent`](e01-water-bent) |
+| 2. Why are carrots orange? | [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://www.youtube.com/@BuiltFromAtoms) | [`e02-carrots-orange`](e02-carrots-orange) |
 
 ## Running the scripts
 
@@ -31,7 +32,8 @@ and is imported by every script; it does nothing on other systems.
 
 ## What the calculations are
 
-Density functional theory with the B3LYP functional, run with [PySCF](https://pyscf.org).
+Density functional theory, run with [PySCF](https://pyscf.org): B3LYP for shapes and energies, and
+time-dependent DFT (TDDFT) with B3LYP and CAM-B3LYP for light absorption.
 Geometries are optimised with [geomeTRIC](https://github.com/leeping/geomeTRIC).
 It is a standard method, not the most accurate one available, and each episode ends with where it misses.
 The measured values we compare with are listed in each episode's README together with their sources.
