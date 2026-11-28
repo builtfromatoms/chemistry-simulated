@@ -1,6 +1,6 @@
 # Episode 1: Why is water bent?
 
-Video: [Calculating Why Water Is Bent](https://www.youtube.com/@BuiltFromAtoms)
+Video: [Why Water Is Bent: DFT on H2O in PySCF](https://youtu.be/grrWGlfedA4)
 
 ## Scripts
 

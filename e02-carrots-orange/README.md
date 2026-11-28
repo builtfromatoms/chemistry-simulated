@@ -1,6 +1,6 @@
 # Episode 2: Why are carrots orange?
 
-Video: [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://www.youtube.com/@BuiltFromAtoms)
+Video: [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://youtu.be/wjGWBKl0Sec)
 
 ## Scripts
 

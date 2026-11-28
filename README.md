@@ -6,8 +6,8 @@ The numbers and shapes in the videos come from the scripts in this repository.
 
 | Episode | Video | Folder |
 |---|---|---|
-| 1. Why is water bent? | [Calculating Why Water Is Bent](https://www.youtube.com/@BuiltFromAtoms) | [`e01-water-bent`](e01-water-bent) |
-| 2. Why are carrots orange? | [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://www.youtube.com/@BuiltFromAtoms) | [`e02-carrots-orange`](e02-carrots-orange) |
+| 1. Why is water bent? | [Why Water Is Bent: DFT on H2O in PySCF](https://youtu.be/grrWGlfedA4) | [`e01-water-bent`](e01-water-bent) |
+| 2. Why are carrots orange? | [Why Carrots Are Orange: TDDFT on Beta-Carotene in PySCF](https://youtu.be/wjGWBKl0Sec) | [`e02-carrots-orange`](e02-carrots-orange) |
 
 ## Running the scripts
 
